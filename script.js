@@ -31,3 +31,13 @@ function closeAllDropdowns() {
   document.querySelectorAll('li.has-sub.open').forEach((li) => li.classList.remove('open'));
   document.querySelectorAll('.arrow').forEach((b) => b.setAttribute('aria-expanded', 'false'));
 }
+
+// see more button
+function toggleText() {
+  const text = document.getElementById("myText");
+  const button = document.querySelector(".see-more");
+
+  text.classList.toggle("expanded");
+
+  button.textContent = text.classList.contains("expanded")? "see Less": "see More";
+}
