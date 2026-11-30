@@ -328,37 +328,55 @@ nav ul li .submenu a:hover {
 
 
 #who {
-  padding: 4em 8em;
+  /* padding: 4em 8em;
   display: flex;
   justify-content: center;
   min-height: 30vh;
-  width: 100%;
+  width: 100%; */
+  padding: 4em 8em;
 }
-.who {
-  /* padding: 1em; */
-box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
-border-radius: 20px;
-width: 70%;
-min-height: 30vh;
-text-align: center;
-}
+
 #who h3 {
   font-family: Figtree, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-font-size: 40px;
+font-size: 25px;
 font-weight: 700;
 letter-spacing: 1.82px;
+margin-bottom: 15px;
 color: #003366;
 }
 #who p {
-  /* padding: 1em; */
+  margin-left: 1em;
 }
 #who p span {
   font-family: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
-font-size: 25px;
+font-size: 19px;
 font-weight: 700;
 /* line-height: 60px; */
 letter-spacing: -1.12px;
 color: #036;
+}
+#history {
+  padding: 4em 8em;
+}
+#history p span {
+    font-family: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+font-size: 19px;
+font-weight: 700;
+/* line-height: 60px; */
+letter-spacing: -1.12px;
+color: #036;
+}
+.history h1 {
+    font-family: Figtree, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+font-size: 25px;
+font-weight: 700;
+letter-spacing: 1.82px;
+margin-bottom: 15px;
+color: #003366;
+}
+.history p {
+  margin-left: 1em;
+  line-height: 23px;
 }
 
 
@@ -459,7 +477,7 @@ color: #fff;
     height: 100vh;          
     overflow: hidden;
     z-index: 0; 
-    margin-bottom: 8vh; }
+    margin-bottom: 3vh; }
   .hero .region {
     font-family: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
 font-size: 52px;
@@ -497,15 +515,15 @@ color: #dce7f2;
     margin-top: 2vh;
   }
    #who {
-    padding: 2em; 
+    padding: 1em; 
+    margin-bottom: 3em;
   }
   #who h3 {
     font-size: 1.4em;
   }
      .who {
-    width: 100%;           /* use the full width on phones */
-    height: auto;          /* grow with the text instead of 30vh */
-    padding: 1.5em 1.2em;
+    width: 100%;           
+    height: auto;         
     margin: 0 auto;
     border-radius: 16px;
   }
@@ -519,5 +537,17 @@ color: #dce7f2;
     font-size: 1em;
     line-height: 1.6;
     text-align: left;      /* centred paragraphs are hard to read on phones */
+  }
+  #history {
+    padding: 1em;
+  }
+  #history h1 {
+    font-size: 1.4em;;
+  }
+  .history {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+
   }
 }
