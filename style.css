@@ -556,6 +556,11 @@ color: #dce7f2;
   #history h1 {
     font-size: 1.4em;;
   }
+  .history p {
+    font-size: 1em;
+    line-height: 1.6;
+    text-align: left;      /* centred paragraphs are hard to read on phones */
+  }
   .history {
     width: 100%;
     height: auto;
@@ -563,7 +568,7 @@ color: #dce7f2;
   }
   .text-content {
     display: -webkit-box;
-    -webkit-line-clamp: 5;
+    -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }

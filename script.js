@@ -39,5 +39,5 @@ function toggleText() {
 
   text.classList.toggle("expanded");
 
-  button.textContent = text.classList.contains("expanded")? "see Less": "see More";
+  button.textContent = text.classList.contains("expanded")? "see Less..": "see More..";
 }
