@@ -572,6 +572,11 @@ color: #dce7f2;
     overflow: visible;
   }
   .see-more {
+    padding: 2px;
     display: inline-block;
+    font-size: 17px;
+    float: right;
+    z-index: 2;
+    cursor: pointer;
   }
 }
