@@ -551,7 +551,7 @@ color: #dce7f2;
     text-align: left;      /* centred paragraphs are hard to read on phones */
   }
   #history {
-    padding: 1em;
+    padding: 1em 1em 4em 1em;
   }
   #history h1 {
     font-size: 1.4em;;
