@@ -443,11 +443,36 @@ color: #fff;
   font-weight: 600;
 }
 
+#departments {
+  padding: 4em 7em;
+  background: #003666;
+  color: #fff;
+}
+
+/* two columns on desktop, because the items are short */
+.dept-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+}
+
+.dept-list li {
+  align-items: center;      /* centres the number with one-line text */
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
 
 @media screen and (max-width: 920px) {
   header {
     padding: 1em;
   }
+}
+
+@media screen and (max-width: 700px) {
+ #departments .duties {
+  max-width: 900px;
+}
 }
 /* =========================================================
    7. MOBILE (695px and below), kept at the end so it wins
@@ -638,5 +663,25 @@ color: #dce7f2;
     float: right;
     z-index: 2;
     cursor: pointer;
+  }
+    #what-we-do {
+    padding: 2em 1em;
+  }
+
+  .duties {
+    max-width: none;
+    padding: 1.5em 1.2em;
+    border-radius: 16px;
+  }
+    #departments {
+    padding: 2em 1em;
+  }
+
+  #departments .duties {
+    max-width: none;
+  }
+
+  .dept-list {
+    grid-template-columns: 1fr;   /* one column on phones */
   }
 }
