@@ -388,6 +388,59 @@ color: #003366;
 }
 
 
+#what-we-do {
+  padding: 4em 7em;
+}
+
+.duties {
+  background: #f1f4f8;
+  border-radius: 20px;
+  padding: 2em;
+  max-width: 700px;
+}
+
+.duties h3 {
+  font-size: 1.6em;
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+.duties-intro {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.duties-list {
+  counter-reset: duty;          /* starts the numbering */
+}
+
+.duties-list li {
+  counter-increment: duty;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+/* the round navy number */
+.duties-list li::before {
+  content: counter(duty);
+  flex-shrink: 0;               /* keeps the circle round when text wraps */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #003366;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
 
 @media screen and (max-width: 920px) {
   header {
@@ -583,5 +636,14 @@ color: #dce7f2;
     float: right;
     z-index: 2;
     cursor: pointer;
+  }
+    #what-we-do {
+    padding: 2em 1em;
+  }
+
+  .duties {
+    max-width: none;
+    padding: 1.5em 1.2em;
+    border-radius: 16px;
   }
 }
