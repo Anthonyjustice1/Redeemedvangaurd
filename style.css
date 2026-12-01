@@ -14,8 +14,7 @@
    ========================================================= */
 html {
   scroll-behavior: smooth;
-  /* scroll-padding-top: -8em;  (negative values are invalid) */
-  scroll-padding-top: 0;
+  scroll-padding-top: 70px; 
 }
 
 body {
