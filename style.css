@@ -384,9 +384,10 @@ color: #fff;
   display: none;
   background: none;
   border: none;
-  color: blue;
+  color: #fff;
   cursor: pointer;
   padding: 0;
+  text-decoration: underline;
 }
 
 
@@ -631,7 +632,7 @@ color: #dce7f2;
     text-align: left;      /* centred paragraphs are hard to read on phones */
   }
   #history {
-    padding: 1em;
+    padding: 1.3em;
   }
   #history h1 {
     font-size: 1.4em;;
