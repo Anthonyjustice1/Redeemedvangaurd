@@ -357,6 +357,8 @@ color: #036;
 }
 #history {
   padding: 4em 8em;
+  background: #036;
+  color: #fff;
 }
 #history p span {
     font-family: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
@@ -364,7 +366,7 @@ font-size: 19px;
 font-weight: 700;
 /* line-height: 60px; */
 letter-spacing: -1.12px;
-color: #036;
+color: #fff;
 }
 .history h1 {
     font-family: Figtree, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
@@ -372,7 +374,7 @@ font-size: 25px;
 font-weight: 700;
 letter-spacing: 1.82px;
 margin-bottom: 15px;
-color: #003366;
+color: #fff;
 }
 .history p {
   margin-left: 1em;
@@ -636,14 +638,5 @@ color: #dce7f2;
     float: right;
     z-index: 2;
     cursor: pointer;
-  }
-    #what-we-do {
-    padding: 2em 1em;
-  }
-
-  .duties {
-    max-width: none;
-    padding: 1.5em 1.2em;
-    border-radius: 16px;
   }
 }
