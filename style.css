@@ -677,6 +677,7 @@ color: #dce7f2;
   }
   #history {
     padding: 1.3em;
+    margin-bottom: 3em;
   }
   #history h1 {
     font-size: 1.4em;;
@@ -711,6 +712,7 @@ color: #dce7f2;
   }
     #what-we-do {
     padding: 2em 1em;
+    margin-bottom: 3em;
   }
 
   .duties {
@@ -720,6 +722,7 @@ color: #dce7f2;
   }
     #departments {
     padding: 2em 1em;
+    margin-bottom: 3em;
   }
 
   #departments .duties {
@@ -731,6 +734,7 @@ color: #dce7f2;
   }
     #programmes {
     padding: 2em 1em;
+    margin-bottom: 3em;
   }
 
   .programmes {
