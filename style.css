@@ -476,7 +476,7 @@ color: #fff;
 .programmes {
   display: flex;
   flex-wrap: wrap;
-  gap: 24px;
+  gap: 50px;
 }
 
 .programme-card {
@@ -735,9 +735,11 @@ color: #dce7f2;
     padding: 2em 1em;
     margin-bottom: 3em;
   }
-
+#programmes h3 {
+   margin-bottom: 40px;
+  }
   .programmes {
-    gap: 16px;
+    gap: 40px;
   }
 
   .programme-card img {
