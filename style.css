@@ -363,9 +363,12 @@ color: #036;
     font-family: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
 font-size: 19px;
 font-weight: 700;
-/* line-height: 60px; */
-letter-spacing: -1.12px;
 color: #fff;
+}
+#history .preamble {
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 1px;
 }
 .history h1 {
     font-family: Figtree, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
@@ -474,13 +477,13 @@ color: #fff;
 }
 
 .programmes {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+
 }
 
 .programme-card {
-  flex: 1 1 280px;
   background: #f1f4f8;
   border-radius: 20px;
   overflow: hidden;
