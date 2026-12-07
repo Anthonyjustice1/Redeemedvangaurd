@@ -94,7 +94,7 @@
     <main class="container">
       <section id="home">
         <div class="hero">
-          <video class="bg-video" autoplay muted loop playsinline>
+          <video class="bg-video" autoplay muted loop playsinline preload="metadata">
             <source src="Images/bg.mp4" type="video/mp4" />
           </video>
 
@@ -197,6 +197,51 @@
     </div>
   </div>
 </section>
+
+<footer class="footer">
+  <div class="footer-content">
+
+    <div class="footer-copy">
+      <img src="./Images/logo.png" alt="Redeemed Vanguard logo" class="footer-logo" /> <p>&#169;2026 Redeemed Vanguard, Region 67 Battalion.</p>
+    </div>
+
+    <div class="footer-nav">
+
+      <!-- SITE MAP -->
+      <div class="footer-sitemap">
+        <ul class="footer-items">
+          <li class="footer-list-title">SITE MAP</li>
+          <li class="footer-list"><a href="#home" class="footer-link">Home</a></li>
+          <li class="footer-list"><a href="#who-we-are" class="footer-link">Who We Are</a></li>
+          <li class="footer-list"><a href="#what-we-do" class="footer-link">What We Do</a></li>
+          <li class="footer-list"><a href="#our-history" class="footer-link">Our History</a></li>
+          <li class="footer-list"><a href="#departments" class="footer-link">Departments / Units</a></li>
+          <li class="footer-list"><a href="#programmes" class="footer-link">Our Programmes</a></li>
+          <li class="footer-list"><a href="#place-order" class="footer-link">Place Order</a></li>
+          <li class="footer-list"><a href="#register" class="footer-link">Register</a></li>
+        </ul>
+      </div>
+
+      <!-- SOCIAL LINKS -->
+      <div class="footer-social">
+        <ul class="footer-items" id="footer-items">
+          <li class="footer-list-title">SOCIAL LINKS</li>
+          <li>
+            <svg id="facebookbtn" height="25px" width="25px">
+              <use href="#facebook" />
+            </svg>
+          </li>
+          <li>
+            <svg id="whatsappbtn" height="25px" width="25px">
+              <use href="#whatsapp" />
+            </svg>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
     </main>
 
     <!-- ===== SVG ICONS ===== -->
@@ -216,6 +261,16 @@
           d="m14.523 18.787s4.501-4.505 6.255-6.26c.146-.146.219-.338.219-.53s-.073-.383-.219-.53c-1.753-1.754-6.255-6.258-6.255-6.258-.144-.145-.334-.217-.524-.217-.193 0-.385.074-.532.221-.293.292-.295.766-.004 1.056l4.978 4.978h-14.692c-.414 0-.75.336-.75.75s.336.75.75.75h14.692l-4.979 4.979c-.289.289-.286.762.006 1.054.148.148.341.222.533.222.19 0 .378-.072.522-.215z"
         />
       </symbol>
+
+       <symbol id="facebook" viewBox="0 0 24 24">
+      <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+      </symbol>
+
+
+       <symbol id="whatsapp" viewBox="0 0 24 24">
+     <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+      </symbol>
     </svg>
   </body>
 </html>
+

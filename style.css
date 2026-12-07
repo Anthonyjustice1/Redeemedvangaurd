@@ -510,6 +510,85 @@ color: #fff;
 }
 
 
+
+/* ===== Footer ===== */
+.footer {
+  color: #f1f4f8;
+  background: #003366;
+  padding: 1em 7em;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.footer-copy p {
+  max-width: 320px;
+  line-height: 1.6;
+}
+
+.footer-nav {
+  display: flex;
+  align-items: flex-start;     /* columns keep their own height */
+  gap: 80px;
+}
+
+.footer-list-title {
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.footer-list {
+  margin-bottom: 12px;
+}
+
+.footer-link {
+  color: #f1f4f8;
+  text-decoration: underline;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* social links: title, then icons stacked below it */
+#footer-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+#footer-items .footer-list-title {
+  margin-bottom: 2px;
+}
+
+#facebookbtn,
+#whatsappbtn {
+  fill: #f1f4f8;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#facebookbtn:hover,
+#whatsappbtn:hover {
+  transform: translateY(-3px);
+}
+
+
+
 @media screen and (max-width: 920px) {
   header {
     padding: 1em;
@@ -747,5 +826,16 @@ color: #dce7f2;
 
   .programme-card img {
     height: 170px;
+  }
+
+  
+  .footer {
+    padding: 2em 1.2em;
+  }
+
+  .footer-content,
+  .footer-nav {
+    flex-direction: column;
+    gap: 30px;
   }
 }
