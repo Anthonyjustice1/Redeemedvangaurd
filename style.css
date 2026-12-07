@@ -540,7 +540,8 @@ color: #fff;
 
 .footer-nav {
   display: flex;
-  align-items: flex-start;     /* columns keep their own height */
+  align-items: flex-start;
+  flex-wrap: wrap;     
   gap: 80px;
 }
 
@@ -832,9 +833,10 @@ color: #dce7f2;
   .footer {
     padding: 2em 1.2em;
   }
-
-  .footer-content,
   .footer-nav {
+
+  }
+  .footer-content {
     flex-direction: column;
     gap: 30px;
   }
